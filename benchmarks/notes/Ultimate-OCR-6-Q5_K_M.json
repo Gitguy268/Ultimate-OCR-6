@@ -1,0 +1,125 @@
+{
+  "rows": [
+    {
+      "sha256": "54232c5ea7543da40ea17342a8722262c62f6cff27a41427960289d6dee6d3cb",
+      "reference": "De trein rijdt langs het weiland.",
+      "prediction": "De trein rijdt langs het weiland."
+    },
+    {
+      "sha256": "a34e4d72a2a0c3f8c1e7103044e7c56c88ed5b031789bd43b07b6f0c347e455a",
+      "reference": "In juni schijnt de zon hier lang.",
+      "prediction": "In juni schijnt de zon hier lang."
+    },
+    {
+      "sha256": "0b54611cd2c709ad6c895cd1846c481f2678c83aaa6aa366ce9e07c1b412cfbe",
+      "reference": "Ik blijf vandag thuis.",
+      "prediction": "Ik blijf vandag thuis."
+    },
+    {
+      "sha256": "5869907c4c04b6f648ab0a2cfc6e1fd58f9c0a43cddef29c92f5a1e8eaa8e3ed",
+      "reference": "The garden gate is locked.",
+      "prediction": "The garden gate is locked."
+    },
+    {
+      "sha256": "e714d2ef1968af7e2e36ddc5ea355dc43fa3d56f8e256612791381fd56aaeba6",
+      "reference": "Please bring teh blue folder.",
+      "prediction": "Please bring teh blue folder."
+    },
+    {
+      "sha256": "5aadec1674e0e970446061394a268a6dc26db8cc9cefd73820a3722cfb7985f9",
+      "reference": "Meet me at the bridge at noon.",
+      "prediction": "Meet me at the bridge at noon."
+    },
+    {
+      "sha256": "21ca4310ccc7f56a2f8d4e8b7b073e6cac6ae32ef7a0cc02f13af44dad6b2c42",
+      "reference": "Sla de backup op in New Folder.",
+      "prediction": "Sla de backup op in New Folder."
+    },
+    {
+      "sha256": "8a7c6efbcad2ed124b1385e6d3c2a640e492c5e24d0fc830aa7ae1d39e5c27af",
+      "reference": "Ask Willem where de markt is.",
+      "prediction": "Ask Willem where de markt is."
+    },
+    {
+      "sha256": "a6a793fa317b28791f2fa395bae180fbf705a36509afaae9a7fc7c37d88dceb2",
+      "reference": "@teh en CloudBee gaan live om 19:45.",
+      "prediction": "@teh en CloudBee gaan live om 19:45."
+    },
+    {
+      "sha256": "b48e8a5aa467909d78967bde2d3876f5ae664cf7af84789c3fc0af106dca0eea",
+      "reference": "684 + 316 = 1000",
+      "prediction": "684 + 316 = 1000"
+    },
+    {
+      "sha256": "f8293eaf018d3d368941db56734c817e1bc629d0ecfe81e90e17b9e51d8bec82",
+      "reference": "17-05-2027 08:15",
+      "prediction": "17-05-2027 08:15"
+    },
+    {
+      "sha256": "573cbe5eeab2919af4e7c4e73441b9f1afaf5d3f437e257ecb5857e45d444d89",
+      "reference": "Order QO10B9 / 48,75 EUR",
+      "prediction": "Order Q010B9 / 48,75 EUR"
+    },
+    {
+      "sha256": "328de02eeb12f4eaf39fea7f8e3b6bb2ffd6ff12fba193aaa0e96c159eb99f16",
+      "reference": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+      "prediction": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82"
+    },
+    {
+      "sha256": "e773cd6cff5829e2cf1b080a9029160b31ff683586ff36e4289098aaaf4681f5",
+      "reference": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+      "prediction": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee."
+    },
+    {
+      "sha256": "59a46ccdcca84c24dda15c5915ce90825dba920e47411949d518b9f3d74e04f6",
+      "reference": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+      "prediction": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30."
+    },
+    {
+      "sha256": "d9901b31f102efd8107fe23ec138f931c8256b7e42779a79460d895570dc0a01",
+      "reference": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+      "prediction": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!"
+    },
+    {
+      "sha256": "e7a8bf1829d6c2d0635cf33687315c55e95c9937e731d556563d0ae27f461a84",
+      "reference": "Vraag 0 in the main chat.\nEdit file TX-30 voor vrijdag.\n@teh leest de update om 10:30.\nSave de map op disk 0.",
+      "prediction": "Vraag 0 in the main chat.\nEdit file TX-30 voor orijdag.\n@teh leest de update om 10:30.\nSave de map op disk 0."
+    },
+    {
+      "sha256": "3ede284aa3ad9913bf1bd28ce14950d3ef03900ccbe02c89e861acbdd3bdbe7a",
+      "reference": "Vraag 4 in the main chat.\nEdit file TX-31 voor vrijdag.\n@teh leest de update om 11:30.\nSave de map op disk 1.",
+      "prediction": "Vraag 4 in the main chat.\nEdit file TX-31 voor vrijdag.\n@teh leest de update om 11:30.\nSave de map op disk 1."
+    },
+    {
+      "sha256": "06b2baf5b6d6f4dc0ea76874af90cc8740dd7d21e85f458f70f7e9f8c6c65c7b",
+      "reference": "Vraag 8 in the main chat.\nEdit file TX-32 voor vrijdag.\n@teh leest de update om 12:30.\nSave de map op disk 2.",
+      "prediction": "Vraag 8 in the main chat.\nEdit file TX-32 voor orijdag.\n@teh leest de update om 12:30.\nSave de map op disk 2."
+    },
+    {
+      "sha256": "77370ed8176599f0295eabe1412bf8fd90d2a0633a42126c4674a367333e9512",
+      "reference": "Vraag 12 in the main chat.\nEdit file TX-33 voor vrijdag.\n@teh leest de update om 13:30.\nSave de map op disk 3.",
+      "prediction": "Vraag 12 in the main chat.\nEdit file TX-33 voor vrijdag.\n@teh leest de update om 13:30.\nSave de map op disk 3."
+    },
+    {
+      "sha256": "1bf56f0264d01436c2f276b6a3ee53a3039132f69cb175794b069cfe1fbc289a",
+      "reference": "Vraag 16 in the main chat.\nEdit file TX-34 voor vrijdag.\n@teh leest de update om 14:30.\nSave de map op disk 4.",
+      "prediction": "Vraag 16 in the main chat.\nEdit file TX-34 voor orijdag.\n@teh leest de update om 14:30.\nSave de map op disk 4."
+    },
+    {
+      "sha256": "058d74684bd0a0fa9b61a584ffd49c16eba68ff83cdab553d178357a6526aff0",
+      "reference": "Vraag 20 in the main chat.\nEdit file TX-35 voor vrijdag.\n@teh leest de update om 15:30.\nSave de map op disk 5.",
+      "prediction": "Vraag 20 in the main chat.\nEdit file TX-35 voor vrijdag.\n@teh leest de update om 15:30.\nSave de map op disk 5."
+    },
+    {
+      "sha256": "44670a4360495e3f2c7dc9528dc876407cfbb9d3ff7344c3208a202ac2642af4",
+      "reference": "Vraag 24 in the main chat.\nEdit file TX-36 voor vrijdag.\n@teh leest de update om 16:30.\nSave de map op disk 6.",
+      "prediction": "Vraag 24 in the main chat.\nEdit file TX-36 voor orijdag.\n@teh leest de update om 16:30.\nSave de map op disk 6."
+    },
+    {
+      "sha256": "b8261097c2f2eca868d9485e1307fd2c54891c815f33123bfb0190f4476b102c",
+      "reference": "Vraag 28 in the main chat.\nEdit file TX-37 voor vrijdag.\n@teh leest de update om 17:30.\nSave de map op disk 7.",
+      "prediction": "Vraag 28 in the main chat.\nEdit file TX-37 voor vrijdag.\n@teh leest de update om 17:30.\nSave de map op disk 7."
+    }
+  ],
+  "prompt_errors": 0
+}

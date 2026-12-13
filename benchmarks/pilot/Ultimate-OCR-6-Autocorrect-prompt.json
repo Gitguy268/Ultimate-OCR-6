@@ -1,0 +1,24 @@
+{
+  "model": "Ultimate-OCR-6-Autocorrect-Q5_K_M.gguf",
+  "errors": 0,
+  "characters": 174,
+  "cer": 0.0,
+  "rows": [
+    {
+      "reference": "Pakbon Z908\nAantal 6\nPrijs € 19,54\nBlad 2 van 3",
+      "prediction": "Pakbon Z908\nAantal 6\nPrijs € 19,54\nBlad 2 van 3"
+    },
+    {
+      "reference": "Archive\nBox: 53-E\n24 May 2025\nCheck receipt",
+      "prediction": "Archive\nBox: 53-E\n24 May 2025\nCheck receipt"
+    },
+    {
+      "reference": "Café Tulip\n2 x espresso\n7,50 EUR\nMerci !",
+      "prediction": "Café Tulip\n2 x espresso\n7,50 EUR\nMerci !"
+    },
+    {
+      "reference": "Museum Nord\nKast B / 14\nZaal 7\n09:00 - 17:00",
+      "prediction": "Museum Nord\nKast  B / 14\nZaal 7\n09:00 - 17:00"
+    }
+  ]
+}

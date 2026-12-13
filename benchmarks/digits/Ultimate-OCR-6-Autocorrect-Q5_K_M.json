@@ -1,0 +1,79 @@
+{
+  "reader": "Ultimate-OCR-6-Autocorrect-Q5_K_M.gguf",
+  "autocorrect": false,
+  "peak_process_mib": 1588.578125,
+  "groups": {
+    "digits": {
+      "chars": 108,
+      "char_errors": 51,
+      "words": 10,
+      "word_errors": 51,
+      "numeric_total": 55,
+      "numeric_errors": 51,
+      "lines": 10,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 2,
+      "samples": 2,
+      "seconds": 96.82045375002781,
+      "cer": 0.4722222222222222,
+      "wer": 5.1,
+      "numeric_accuracy": 0.07272727272727275
+    },
+    "all": {
+      "chars": 108,
+      "char_errors": 51,
+      "words": 10,
+      "word_errors": 51,
+      "numeric_total": 55,
+      "numeric_errors": 51,
+      "lines": 10,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 2,
+      "samples": 2,
+      "seconds": 96.82045375002781,
+      "cer": 0.4722222222222222,
+      "wer": 5.1,
+      "numeric_accuracy": 0.07272727272727275
+    }
+  },
+  "rows": [
+    {
+      "category": "digits",
+      "sha256": "9b7025bc63909992c83cf968a19b9948c171614bd45f92ebca08be192ecb9664",
+      "reference": "3509529366\n6410122392\n7273622671\n4922090954\n8364607419",
+      "prediction": "3 5 0 3 5 2 9 3 6 6\n6 4 1 0 1 2 2 3 3 2\n7 2 7 3 6 2 2 6 7 1\n4 9 2 2 0 3 0 3 5 4\n8 3 6 4 6 0 7 4 1 3",
+      "chars": 54,
+      "char_errors": 50,
+      "words": 5,
+      "word_errors": 50,
+      "numeric_total": 50,
+      "numeric_errors": 50,
+      "lines": 5,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 1,
+      "samples": 1,
+      "seconds": 49.77128770801937
+    },
+    {
+      "category": "digits",
+      "sha256": "7ecde1e3f252dd3e37cebc6f70c45fbf616b1a3ce754dbc00d644ef6004eb5bf",
+      "reference": "1808541499\n3702045737\n3645558486\n9836118133\n8356634193",
+      "prediction": "1808541499\n3702045737\n3645558486\n5836118133\n8356634193",
+      "chars": 54,
+      "char_errors": 1,
+      "words": 5,
+      "word_errors": 1,
+      "numeric_total": 5,
+      "numeric_errors": 1,
+      "lines": 5,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 1,
+      "samples": 1,
+      "seconds": 47.04916604200844
+    }
+  ]
+}

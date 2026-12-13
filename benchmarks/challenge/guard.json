@@ -1,0 +1,446 @@
+{
+  "v5-auto": {
+    "raw": {
+      "chars": 617,
+      "char_errors": 6,
+      "words": 122,
+      "word_errors": 3,
+      "numeric_total": 18,
+      "numeric_errors": 1,
+      "lines": 28,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 3,
+      "samples": 16,
+      "cer": 0.009724473257698542,
+      "wer": 0.02459016393442623,
+      "numeric_accuracy": 0.9444444444444444
+    },
+    "guarded": {
+      "chars": 617,
+      "char_errors": 3,
+      "words": 122,
+      "word_errors": 4,
+      "numeric_total": 18,
+      "numeric_errors": 1,
+      "lines": 28,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 2,
+      "samples": 16,
+      "cer": 0.004862236628849271,
+      "wer": 0.03278688524590164,
+      "numeric_accuracy": 0.9444444444444444
+    },
+    "rows": [
+      {
+        "target": "De trein rijdt langs het weiland.",
+        "literal": "De trein rijdt langs het weiland.",
+        "raw": "De trein rijdt langs het weiland.",
+        "accepted": "De trein rijdt langs het weiland.",
+        "rejected": false
+      },
+      {
+        "target": "In juni schijnt de zon hier lang.",
+        "literal": "In juni schijnt de zon hier lang.",
+        "raw": "In juni schijnt de zon hier lang.",
+        "accepted": "In juni schijnt de zon hier lang.",
+        "rejected": false
+      },
+      {
+        "target": "Ik blijf vandaag thuis.",
+        "literal": "Ik blijf vandag thuis.",
+        "raw": "Ik blijf vandag thuis.",
+        "accepted": "Ik blijf vandag thuis.",
+        "rejected": false
+      },
+      {
+        "target": "The garden gate is locked.",
+        "literal": "The garden gate is locked.",
+        "raw": "The garden gate is locked.",
+        "accepted": "The garden gate is locked.",
+        "rejected": false
+      },
+      {
+        "target": "Please bring the blue folder.",
+        "literal": "Please bring teh blue folder.",
+        "raw": "Please bring the blue folder.",
+        "accepted": "Please bring the blue folder.",
+        "rejected": false
+      },
+      {
+        "target": "Meet me at the bridge at noon.",
+        "literal": "Meet me at the bridge at noon.",
+        "raw": "Meet me at the bridge at noon.",
+        "accepted": "Meet me at the bridge at noon.",
+        "rejected": false
+      },
+      {
+        "target": "Sla de backup op in New Folder.",
+        "literal": "Sla de backup op in New Folder.",
+        "raw": "Sla de backup op in New Folder.",
+        "accepted": "Sla de backup op in New Folder.",
+        "rejected": false
+      },
+      {
+        "target": "Ask Willem where de markt is.",
+        "literal": "Ask Willem where de markt is.",
+        "raw": "Ask Willem where de markt is.",
+        "accepted": "Ask Willem where de markt is.",
+        "rejected": true
+      },
+      {
+        "target": "@teh en CloudBee gaan live om 19:45.",
+        "literal": "@teh en CloudBee gaan live om 19:45.",
+        "raw": "@the en CloudBee gaan live om 19:45.",
+        "accepted": "@teh en CloudBee gaan live om 19:45.",
+        "rejected": true
+      },
+      {
+        "target": "684 + 316 = 1000",
+        "literal": "684+ 316 = 1000",
+        "raw": "684 + 316 = 1000",
+        "accepted": "684+ 316 = 1000",
+        "rejected": true
+      },
+      {
+        "target": "17-05-2027 08:15",
+        "literal": "17-05-2027 08:15",
+        "raw": "17-05-2027 08:15",
+        "accepted": "17-05-2027 08:15",
+        "rejected": false
+      },
+      {
+        "target": "Order QO10B9 / 48,75 EUR",
+        "literal": "Order Q010B9 / 48,75 EUR",
+        "raw": "Order Q010B9 / 48,75 EUR",
+        "accepted": "Order Q010B9 / 48,75 EUR",
+        "rejected": false
+      },
+      {
+        "target": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "literal": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "raw": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "accepted": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "rejected": false
+      },
+      {
+        "target": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "literal": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "raw": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "accepted": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "rejected": false
+      },
+      {
+        "target": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "literal": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "raw": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "accepted": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "rejected": false
+      },
+      {
+        "target": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "literal": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "raw": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "accepted": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "rejected": false
+      }
+    ]
+  },
+  "Ultimate-OCR-6-Autocorrect-Q5_K_M": {
+    "raw": {
+      "chars": 617,
+      "char_errors": 4,
+      "words": 122,
+      "word_errors": 3,
+      "numeric_total": 18,
+      "numeric_errors": 1,
+      "lines": 28,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 2,
+      "samples": 16,
+      "cer": 0.006482982171799027,
+      "wer": 0.02459016393442623,
+      "numeric_accuracy": 0.9444444444444444
+    },
+    "guarded": {
+      "chars": 617,
+      "char_errors": 6,
+      "words": 122,
+      "word_errors": 7,
+      "numeric_total": 18,
+      "numeric_errors": 1,
+      "lines": 28,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 2,
+      "samples": 16,
+      "cer": 0.009724473257698542,
+      "wer": 0.05737704918032787,
+      "numeric_accuracy": 0.9444444444444444
+    },
+    "rows": [
+      {
+        "target": "De trein rijdt langs het weiland.",
+        "literal": "De trein rijdt langs het weiland.",
+        "raw": "De trein rijdt langs het weiland.",
+        "accepted": "De trein rijdt langs het weiland.",
+        "rejected": false
+      },
+      {
+        "target": "In juni schijnt de zon hier lang.",
+        "literal": "In juni schijnt de zon hier lang.",
+        "raw": "In juni schijnt de zon hier lang.",
+        "accepted": "In juni schijnt de zon hier lang.",
+        "rejected": false
+      },
+      {
+        "target": "Ik blijf vandaag thuis.",
+        "literal": "Ik blijf vandag thuis.",
+        "raw": "Ik blijf vandag thuis.",
+        "accepted": "Ik blijf vandag thuis.",
+        "rejected": false
+      },
+      {
+        "target": "The garden gate is locked.",
+        "literal": "The garden gate is locked.",
+        "raw": "The garden gate is locked.",
+        "accepted": "The garden gate is locked.",
+        "rejected": false
+      },
+      {
+        "target": "Please bring the blue folder.",
+        "literal": "Please bring teh blue folder.",
+        "raw": "Please bring the blue folder.",
+        "accepted": "Please bring the blue folder.",
+        "rejected": false
+      },
+      {
+        "target": "Meet me at the bridge at noon.",
+        "literal": "Meet me at the bridge at noon.",
+        "raw": "Meet me at the bridge at noon.",
+        "accepted": "Meet me at the bridge at noon.",
+        "rejected": false
+      },
+      {
+        "target": "Sla de backup op in New Folder.",
+        "literal": "Sla de backup op in New Folder.",
+        "raw": "Sla de backup op in New Folder.",
+        "accepted": "Sla de backup op in New Folder.",
+        "rejected": false
+      },
+      {
+        "target": "Ask Willem where de markt is.",
+        "literal": "Ask Willem where de markt is.",
+        "raw": "Ask Willem where de markt is.",
+        "accepted": "Ask Willem where de markt is.",
+        "rejected": false
+      },
+      {
+        "target": "@teh en CloudBee gaan live om 19:45.",
+        "literal": "@teh en CloudBee gaan live om 19:45.",
+        "raw": "@the en CloudBee gaan live om 19:45.",
+        "accepted": "@teh en CloudBee gaan live om 19:45.",
+        "rejected": true
+      },
+      {
+        "target": "684 + 316 = 1000",
+        "literal": "684+316=1000",
+        "raw": "684 + 316 = 1000",
+        "accepted": "684+316=1000",
+        "rejected": true
+      },
+      {
+        "target": "17-05-2027 08:15",
+        "literal": "17-05-2027 08:15",
+        "raw": "17-05-2027 08:15",
+        "accepted": "17-05-2027 08:15",
+        "rejected": false
+      },
+      {
+        "target": "Order QO10B9 / 48,75 EUR",
+        "literal": "Order Q010B9 / 48,75 EUR",
+        "raw": "Order Q010B9 / 48,75 EUR",
+        "accepted": "Order Q010B9 / 48,75 EUR",
+        "rejected": false
+      },
+      {
+        "target": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "literal": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "raw": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "accepted": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "rejected": false
+      },
+      {
+        "target": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "literal": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "raw": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "accepted": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "rejected": false
+      },
+      {
+        "target": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "literal": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "raw": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "accepted": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "rejected": false
+      },
+      {
+        "target": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "literal": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "raw": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "accepted": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "rejected": false
+      }
+    ]
+  },
+  "Ultimate-OCR-6-Autocorrect-Q8_0": {
+    "raw": {
+      "chars": 617,
+      "char_errors": 6,
+      "words": 122,
+      "word_errors": 3,
+      "numeric_total": 18,
+      "numeric_errors": 1,
+      "lines": 28,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 3,
+      "samples": 16,
+      "cer": 0.009724473257698542,
+      "wer": 0.02459016393442623,
+      "numeric_accuracy": 0.9444444444444444
+    },
+    "guarded": {
+      "chars": 617,
+      "char_errors": 2,
+      "words": 122,
+      "word_errors": 2,
+      "numeric_total": 18,
+      "numeric_errors": 1,
+      "lines": 28,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 1,
+      "samples": 16,
+      "cer": 0.0032414910858995136,
+      "wer": 0.01639344262295082,
+      "numeric_accuracy": 0.9444444444444444
+    },
+    "rows": [
+      {
+        "target": "De trein rijdt langs het weiland.",
+        "literal": "De trein rijdt langs het weiland.",
+        "raw": "De trein rijdt langs het weiland.",
+        "accepted": "De trein rijdt langs het weiland.",
+        "rejected": false
+      },
+      {
+        "target": "In juni schijnt de zon hier lang.",
+        "literal": "In juni schijnt de zon hier lang.",
+        "raw": "In juni schijnt de zon hier lang.",
+        "accepted": "In juni schijnt de zon hier lang.",
+        "rejected": false
+      },
+      {
+        "target": "Ik blijf vandaag thuis.",
+        "literal": "Ik blijf vandag thuis.",
+        "raw": "Ik blijf vandag thuis.",
+        "accepted": "Ik blijf vandag thuis.",
+        "rejected": false
+      },
+      {
+        "target": "The garden gate is locked.",
+        "literal": "The garden gate is locked.",
+        "raw": "The garden gate is locked.",
+        "accepted": "The garden gate is locked.",
+        "rejected": false
+      },
+      {
+        "target": "Please bring the blue folder.",
+        "literal": "Please bring teh blue folder.",
+        "raw": "Please bring the blue folder.",
+        "accepted": "Please bring the blue folder.",
+        "rejected": false
+      },
+      {
+        "target": "Meet me at the bridge at noon.",
+        "literal": "Meet me at the bridge at noon.",
+        "raw": "Meet me at the bridge at noon.",
+        "accepted": "Meet me at the bridge at noon.",
+        "rejected": false
+      },
+      {
+        "target": "Sla de backup op in New Folder.",
+        "literal": "Sla de backup op in New Folder.",
+        "raw": "Sla de backup op in New Folder.",
+        "accepted": "Sla de backup op in New Folder.",
+        "rejected": false
+      },
+      {
+        "target": "Ask Willem where de markt is.",
+        "literal": "Ask Willem where de markt is.",
+        "raw": "Ask Willem where de markt is.",
+        "accepted": "Ask Willem where de markt is.",
+        "rejected": true
+      },
+      {
+        "target": "@teh en CloudBee gaan live om 19:45.",
+        "literal": "@teh en CloudBee gaan live om 19:45.",
+        "raw": "@the en CloudBee gaan live om 19:45.",
+        "accepted": "@teh en CloudBee gaan live om 19:45.",
+        "rejected": true
+      },
+      {
+        "target": "684 + 316 = 1000",
+        "literal": "684 + 316 = 1000",
+        "raw": "684 + 316 = 1000",
+        "accepted": "684 + 316 = 1000",
+        "rejected": false
+      },
+      {
+        "target": "17-05-2027 08:15",
+        "literal": "17-05-2027 08:15",
+        "raw": "17-05-2027 08:15",
+        "accepted": "17-05-2027 08:15",
+        "rejected": false
+      },
+      {
+        "target": "Order QO10B9 / 48,75 EUR",
+        "literal": "Order Q010B9 / 48,75 EUR",
+        "raw": "Order Q010B9 / 48,75 EUR",
+        "accepted": "Order Q010B9 / 48,75 EUR",
+        "rejected": false
+      },
+      {
+        "target": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "literal": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "raw": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "accepted": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "rejected": false
+      },
+      {
+        "target": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "literal": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "raw": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "accepted": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "rejected": false
+      },
+      {
+        "target": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "literal": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "raw": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "accepted": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "rejected": false
+      },
+      {
+        "target": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "literal": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "raw": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "accepted": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "rejected": false
+      }
+    ]
+  }
+}

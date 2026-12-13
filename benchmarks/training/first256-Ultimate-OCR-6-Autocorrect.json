@@ -1,0 +1,33 @@
+{
+  "model": "Ultimate-OCR-6-Autocorrect",
+  "rank": 8,
+  "vision": false,
+  "accum": 2,
+  "dataset": "3f0b3e79db7404e90903b4b436255d2037bb215994140ef06100b1df37c77978",
+  "parameters": 450560,
+  "history": [
+    {
+      "examples": 0,
+      "validation_loss": 1.181729719042778,
+      "seconds": 0
+    },
+    {
+      "examples": 32,
+      "validation_loss": 1.1652457565069199,
+      "seconds": 23.63737770798616,
+      "peak_rss": 6211026944
+    },
+    {
+      "examples": 128,
+      "validation_loss": 1.0896015465259552,
+      "seconds": 138.18781945796218,
+      "peak_rss": 6211026944
+    },
+    {
+      "examples": 256,
+      "validation_loss": 1.0507429838180542,
+      "seconds": 300.42045233299723,
+      "peak_rss": 6211026944
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "reader": "specialist.safetensors",
+  "peak_process_mib": 439.3125,
+  "chars": 40,
+  "char_errors": 40,
+  "words": 6,
+  "word_errors": 6,
+  "numeric_total": 8,
+  "numeric_errors": 8,
+  "lines": 6,
+  "missing": 0,
+  "extra": 0,
+  "unnecessary_edits": 0,
+  "samples": 6,
+  "seconds": 0.049409874074626714,
+  "exact": 0,
+  "cer": 1.0,
+  "wer": 1.0,
+  "numeric_accuracy": 0.0
+}

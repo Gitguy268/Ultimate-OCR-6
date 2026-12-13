@@ -1,0 +1,10 @@
+Ultimate-OCR-6-Q5_K_M.gguf qwen35 model
+Ultimate-OCR-6-Q8_0.gguf qwen35 model
+mmproj.gguf clip projector
+Ultimate-OCR-6-Autocorrect-Q5_K_M.gguf qwen35 model
+Ultimate-OCR-6-Autocorrect-Q8_0.gguf qwen35 model
+mmproj.gguf clip projector
+{"key":"Ultimate-OCR-6-Autocorrect-Q5_K_M","backend":"CPU","prediction":"06 0325 0046"}
+{"key":"Ultimate-OCR-6-Autocorrect-Q8_0","backend":"CPU","prediction":"06 0325 0046"}
+{"key":"Ultimate-OCR-6-Q5_K_M","backend":"CPU","prediction":"06 0325 0046"}
+{"key":"Ultimate-OCR-6-Q8_0","backend":"CPU","prediction":"06 0325 0046"}

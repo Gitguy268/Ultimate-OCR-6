@@ -1,0 +1,12 @@
+Ultimate-OCR-6 and Ultimate-OCR-6-Autocorrect — direct note experiments
+
+Modified from Xiaomi-OCR-0 by Xiaomi Research, Apache License 2.0
+https://huggingface.co/xiaomi-research/Xiaomi-OCR-0
+Revision bbd8cf8d21f256b3644b44cb860f3a7cecb93c30
+The upstream model is based on Qwen3.5-0.8B.
+
+Each model independently adapts 14 language projections with rank-16
+residuals on locally rendered Dutch and English synthetic examples.
+The GGUF distributions quantize the decoder and separate fused projections.
+No earlier Ultimate-OCR weights, personal examples, evaluation data or font
+files are included. See LICENSE for the Apache License 2.0.

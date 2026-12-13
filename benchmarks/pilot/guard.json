@@ -1,0 +1,278 @@
+{
+  "v5-auto": {
+    "raw": {
+      "chars": 225,
+      "char_errors": 9,
+      "words": 44,
+      "word_errors": 6,
+      "numeric_total": 12,
+      "numeric_errors": 0,
+      "lines": 10,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 2,
+      "samples": 8,
+      "cer": 0.04,
+      "wer": 0.13636363636363635,
+      "numeric_accuracy": 1.0
+    },
+    "guarded": {
+      "chars": 225,
+      "char_errors": 10,
+      "words": 44,
+      "word_errors": 7,
+      "numeric_total": 12,
+      "numeric_errors": 0,
+      "lines": 10,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 3,
+      "samples": 8,
+      "cer": 0.044444444444444446,
+      "wer": 0.1590909090909091,
+      "numeric_accuracy": 1.0
+    },
+    "rows": [
+      {
+        "target": "Factuur  B617X25\n16-04-2028\nTotaal  € 617,25",
+        "literal": "Factuur B617X25\n16-04-2028\nTotaal € 617,25",
+        "raw": "Factuur B617X25\n16-04-2028\nTotaal € 617,25",
+        "accepted": "Factuur B617X25\n16-04-2028\nTotaal € 617,25",
+        "rejected": false
+      },
+      {
+        "target": "vandaag huren wij een huis in wijk 27",
+        "literal": "vandaag huren wij een hum in wijk 27",
+        "raw": "vandag huren wij een hous in wijik 27",
+        "accepted": "vandaag huren wij een hum in wijk 27",
+        "rejected": true
+      },
+      {
+        "target": "wat gebeurt er straks met ons huiswerk",
+        "literal": "wat gebeurdt er straks met ons huiswerk",
+        "raw": "Wat gebeurdt er straks met ons buiswerk",
+        "accepted": "wat gebeurdt er straks met ons huiswerk",
+        "rejected": true
+      },
+      {
+        "target": "06 0325 0046",
+        "literal": "06 0325 0046",
+        "raw": "06 0325 0046",
+        "accepted": "06 0325 0046",
+        "rejected": false
+      },
+      {
+        "target": "Thijs heeft 988 tokens gekregen",
+        "literal": "Thijs heeft 988 tokens gekregen",
+        "raw": "Thijs heeft 988 tokens gekregen",
+        "accepted": "Thijs heeft 988 tokens gekregen",
+        "rejected": false
+      },
+      {
+        "target": "straks Noor een groene jas",
+        "literal": "straks Noor een groene jas",
+        "raw": "straks Noor een groene jas",
+        "accepted": "straks Noor een groene jas",
+        "rejected": false
+      },
+      {
+        "target": "4 × 283 ÷ 2",
+        "literal": "4x283÷2",
+        "raw": "4 × 283 ÷ 2",
+        "accepted": "4x283÷2",
+        "rejected": true
+      },
+      {
+        "target": "Find the invoice for Meike",
+        "literal": "Find teh invoice for Meike",
+        "raw": "Find the invoice for Meike",
+        "accepted": "Find the invoice for Meike",
+        "rejected": false
+      }
+    ]
+  },
+  "Ultimate-OCR-6-Autocorrect-Q5_K_M": {
+    "raw": {
+      "chars": 225,
+      "char_errors": 180,
+      "words": 44,
+      "word_errors": 92,
+      "numeric_total": 13,
+      "numeric_errors": 2,
+      "lines": 10,
+      "missing": 0,
+      "extra": 87,
+      "unnecessary_edits": 1,
+      "samples": 8,
+      "cer": 0.8,
+      "wer": 2.090909090909091,
+      "numeric_accuracy": 0.8461538461538461
+    },
+    "guarded": {
+      "chars": 225,
+      "char_errors": 5,
+      "words": 44,
+      "word_errors": 6,
+      "numeric_total": 14,
+      "numeric_errors": 2,
+      "lines": 10,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 1,
+      "samples": 8,
+      "cer": 0.022222222222222223,
+      "wer": 0.13636363636363635,
+      "numeric_accuracy": 0.8571428571428572
+    },
+    "rows": [
+      {
+        "target": "Factuur  B617X25\n16-04-2028\nTotaal  € 617,25",
+        "literal": "Factuur  B617X25\n16-04-2028\nTotaal  € 617,25",
+        "raw": "Factuur  B617X25\n16-04-2028\nTotaal  € 617,25",
+        "accepted": "Factuur  B617X25\n16-04-2028\nTotaal  € 617,25",
+        "rejected": false
+      },
+      {
+        "target": "vandaag huren wij een huis in wijk 27",
+        "literal": "vandag huren wij een1huis in wijk 27",
+        "raw": "v For\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv",
+        "accepted": "vandag huren wij een1huis in wijk 27",
+        "rejected": true
+      },
+      {
+        "target": "wat gebeurt er straks met ons huiswerk",
+        "literal": "wat gebeurdt er straks met ons1uiswerk",
+        "raw": "wat gebeurd er straks met ons1huiswerk",
+        "accepted": "wat gebeurdt er straks met ons1uiswerk",
+        "rejected": true
+      },
+      {
+        "target": "06 0325 0046",
+        "literal": "06 0325 0046",
+        "raw": "06 0325 0046",
+        "accepted": "06 0325 0046",
+        "rejected": false
+      },
+      {
+        "target": "Thijs heeft 988 tokens gekregen",
+        "literal": "Thijs heeft 988 tokens gekregen",
+        "raw": "Thijs heeft 988 tokens gekregen",
+        "accepted": "Thijs heeft 988 tokens gekregen",
+        "rejected": false
+      },
+      {
+        "target": "straks Noor een groene jas",
+        "literal": "straks Noor een groene jas",
+        "raw": "straks Noor een groene jas",
+        "accepted": "straks Noor een groene jas",
+        "rejected": false
+      },
+      {
+        "target": "4 × 283 ÷ 2",
+        "literal": "4 × 283 ÷ 2",
+        "raw": "4 × 283 ÷ 2",
+        "accepted": "4 × 283 ÷ 2",
+        "rejected": false
+      },
+      {
+        "target": "Find the invoice for Meike",
+        "literal": "Find teh invoice for Meike",
+        "raw": "Find the invoice for Meike",
+        "accepted": "Find the invoice for Meike",
+        "rejected": false
+      }
+    ]
+  },
+  "Ultimate-OCR-6-Autocorrect-Q8_0": {
+    "raw": {
+      "chars": 225,
+      "char_errors": 180,
+      "words": 44,
+      "word_errors": 92,
+      "numeric_total": 13,
+      "numeric_errors": 2,
+      "lines": 10,
+      "missing": 0,
+      "extra": 87,
+      "unnecessary_edits": 1,
+      "samples": 8,
+      "cer": 0.8,
+      "wer": 2.090909090909091,
+      "numeric_accuracy": 0.8461538461538461
+    },
+    "guarded": {
+      "chars": 225,
+      "char_errors": 5,
+      "words": 44,
+      "word_errors": 6,
+      "numeric_total": 14,
+      "numeric_errors": 2,
+      "lines": 10,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 1,
+      "samples": 8,
+      "cer": 0.022222222222222223,
+      "wer": 0.13636363636363635,
+      "numeric_accuracy": 0.8571428571428572
+    },
+    "rows": [
+      {
+        "target": "Factuur  B617X25\n16-04-2028\nTotaal  € 617,25",
+        "literal": "Factuur  B617X25\n16-04-2028\nTotaal  € 617,25",
+        "raw": "Factuur  B617X25\n16-04-2028\nTotaal  € 617,25",
+        "accepted": "Factuur  B617X25\n16-04-2028\nTotaal  € 617,25",
+        "rejected": false
+      },
+      {
+        "target": "vandaag huren wij een huis in wijk 27",
+        "literal": "vandag huren wij een1huis in wijk 27",
+        "raw": "v For\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv\nv",
+        "accepted": "vandag huren wij een1huis in wijk 27",
+        "rejected": true
+      },
+      {
+        "target": "wat gebeurt er straks met ons huiswerk",
+        "literal": "wat gebeurdt er straks met ons1uiswerk",
+        "raw": "wat gebeurd er straks met ons1huiswerk",
+        "accepted": "wat gebeurdt er straks met ons1uiswerk",
+        "rejected": true
+      },
+      {
+        "target": "06 0325 0046",
+        "literal": "06 0325 0046",
+        "raw": "06 0325 0046",
+        "accepted": "06 0325 0046",
+        "rejected": false
+      },
+      {
+        "target": "Thijs heeft 988 tokens gekregen",
+        "literal": "Thijs heeft 988 tokens gekregen",
+        "raw": "Thijs heeft 988 tokens gekregen",
+        "accepted": "Thijs heeft 988 tokens gekregen",
+        "rejected": false
+      },
+      {
+        "target": "straks Noor een groene jas",
+        "literal": "straks Noor een groene jas",
+        "raw": "straks Noor een groene jas",
+        "accepted": "straks Noor een groene jas",
+        "rejected": false
+      },
+      {
+        "target": "4 × 283 ÷ 2",
+        "literal": "4 × 283 ÷ 2",
+        "raw": "4 × 283 ÷ 2",
+        "accepted": "4 × 283 ÷ 2",
+        "rejected": false
+      },
+      {
+        "target": "Find the invoice for Meike",
+        "literal": "Find teh invoice for Meike",
+        "raw": "Find the invoice for Meike",
+        "accepted": "Find the invoice for Meike",
+        "rejected": false
+      }
+    ]
+  }
+}

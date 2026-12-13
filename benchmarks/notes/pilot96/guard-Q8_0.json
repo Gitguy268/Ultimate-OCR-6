@@ -1,0 +1,242 @@
+{
+  "challenge": {
+    "raw": {
+      "chars": 617,
+      "char_errors": 7,
+      "words": 122,
+      "word_errors": 4,
+      "numeric_total": 18,
+      "numeric_errors": 1,
+      "lines": 28,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 2,
+      "samples": 16,
+      "cer": 0.011345218800648298,
+      "wer": 0.03278688524590164,
+      "numeric_accuracy": 0.9444444444444444
+    },
+    "guarded": {
+      "chars": 617,
+      "char_errors": 4,
+      "words": 122,
+      "word_errors": 3,
+      "numeric_total": 18,
+      "numeric_errors": 1,
+      "lines": 28,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 1,
+      "samples": 16,
+      "cer": 0.006482982171799027,
+      "wer": 0.02459016393442623,
+      "numeric_accuracy": 0.9444444444444444
+    },
+    "rows": [
+      {
+        "target": "De trein rijdt langs het weiland.",
+        "literal": "De trein rijdt langs het weiland.",
+        "raw": "De trein rijdt langs het weiland.",
+        "accepted": "De trein rijdt langs het weiland.",
+        "rejected": false
+      },
+      {
+        "target": "In juni schijnt de zon hier lang.",
+        "literal": "In juni schijnt de zon hier lang.",
+        "raw": "In juni schijnt de zon hier lang.",
+        "accepted": "In juni schijnt de zon hier lang.",
+        "rejected": false
+      },
+      {
+        "target": "Ik blijf vandaag thuis.",
+        "literal": "Ik blijf vandag thuis.",
+        "raw": "Ik blijf v从dag thuis.",
+        "accepted": "Ik blijf vandag thuis.",
+        "rejected": true
+      },
+      {
+        "target": "The garden gate is locked.",
+        "literal": "The garden gate is locked.",
+        "raw": "The garden gate is locked.",
+        "accepted": "The garden gate is locked.",
+        "rejected": false
+      },
+      {
+        "target": "Please bring the blue folder.",
+        "literal": "Please bring teh blue folder.",
+        "raw": "Please bring theh blue folder.",
+        "accepted": "Please bring teh blue folder.",
+        "rejected": true
+      },
+      {
+        "target": "Meet me at the bridge at noon.",
+        "literal": "Meet me at the bridge at noon.",
+        "raw": "Meet me at the bridge at noon.",
+        "accepted": "Meet me at the bridge at noon.",
+        "rejected": false
+      },
+      {
+        "target": "Sla de backup op in New Folder.",
+        "literal": "Sla de backup op in New Folder.",
+        "raw": "Sla de backup op in New Folder.",
+        "accepted": "Sla de backup op in New Folder.",
+        "rejected": false
+      },
+      {
+        "target": "Ask Willem where de markt is.",
+        "literal": "Ask Willem where de markt is.",
+        "raw": "Ask Willem where de markt is.",
+        "accepted": "Ask Willem where de markt is.",
+        "rejected": false
+      },
+      {
+        "target": "@teh en CloudBee gaan live om 19:45.",
+        "literal": "@teh en CloudBee gaan live om 19:45.",
+        "raw": "@teh en CloudBee gaan live om 19:45.",
+        "accepted": "@teh en CloudBee gaan live om 19:45.",
+        "rejected": false
+      },
+      {
+        "target": "684 + 316 = 1000",
+        "literal": "684 + 316 = 1000",
+        "raw": "684 + 316 = 1000",
+        "accepted": "684 + 316 = 1000",
+        "rejected": false
+      },
+      {
+        "target": "17-05-2027 08:15",
+        "literal": "17-05-2027 08:15",
+        "raw": "17-05-2027 08:15",
+        "accepted": "17-05-2027 08:15",
+        "rejected": false
+      },
+      {
+        "target": "Order QO10B9 / 48,75 EUR",
+        "literal": "Order Q010B9 / 48,75 EUR",
+        "raw": "Order Q010B9 / 48,75 EUR",
+        "accepted": "Order Q010B9 / 48,75 EUR",
+        "rejected": false
+      },
+      {
+        "target": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "literal": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "raw": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "accepted": "Order 1669\nSubtotal 42.00\nTax 8.82\nTotal 50.82",
+        "rejected": false
+      },
+      {
+        "target": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "literal": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "raw": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "accepted": "Afspraak op 16 mei\nBalie 3, kamer B14\nNeem uw pas mee.",
+        "rejected": false
+      },
+      {
+        "target": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "literal": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "raw": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "accepted": "Will you join the call?\nMijn microfoon doet het weer.\nWe start at 14:30.",
+        "rejected": false
+      },
+      {
+        "target": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "literal": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "raw": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot z柱erdag!",
+        "accepted": "Reis naar Zeeland\nVerzamel bij het station.\nDe bus gaat om 09:20.\nPak een warme trui.\nNeem wat brood mee.\nTot zaterdag!",
+        "rejected": true
+      }
+    ]
+  },
+  "mixed": {
+    "raw": {
+      "chars": 877,
+      "char_errors": 12,
+      "words": 184,
+      "word_errors": 8,
+      "numeric_total": 32,
+      "numeric_errors": 0,
+      "lines": 32,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 8,
+      "samples": 8,
+      "cer": 0.013683010262257697,
+      "wer": 0.043478260869565216,
+      "numeric_accuracy": 1.0
+    },
+    "guarded": {
+      "chars": 877,
+      "char_errors": 4,
+      "words": 184,
+      "word_errors": 4,
+      "numeric_total": 32,
+      "numeric_errors": 0,
+      "lines": 32,
+      "missing": 0,
+      "extra": 0,
+      "unnecessary_edits": 4,
+      "samples": 8,
+      "cer": 0.004561003420752566,
+      "wer": 0.021739130434782608,
+      "numeric_accuracy": 1.0
+    },
+    "rows": [
+      {
+        "target": "Vraag 0 in the main chat.\nEdit file TX-30 voor vrijdag.\n@teh leest de update om 10:30.\nSave de map op disk 0.",
+        "literal": "Vraag 0 in the main chat.\nEdit file TX-30 voor orijdag.\n@teh leest de update om 10:30.\nSave de map op disk 0.",
+        "raw": "Vraag 0 in the main chat.\nEdit file TX-30 voor orijdag.\n@teh leest de update om 10:30.\nSave de map op disk 0.",
+        "accepted": "Vraag 0 in the main chat.\nEdit file TX-30 voor orijdag.\n@teh leest de update om 10:30.\nSave de map op disk 0.",
+        "rejected": false
+      },
+      {
+        "target": "Vraag 4 in the main chat.\nEdit file TX-31 voor vrijdag.\n@teh leest de update om 11:30.\nSave de map op disk 1.",
+        "literal": "Vraag 4 in the main chat.\nEdit file TX-31 voor vrijdag.\n@teh leest de update om 11:30.\nSave de map op disk 1.",
+        "raw": "Vraag 4 in the main chat.\nEdit file TX-31 voor vrijdag.\n@the leest de update om 11:30.\nSave de map op disk 1.",
+        "accepted": "Vraag 4 in the main chat.\nEdit file TX-31 voor vrijdag.\n@teh leest de update om 11:30.\nSave de map op disk 1.",
+        "rejected": true
+      },
+      {
+        "target": "Vraag 8 in the main chat.\nEdit file TX-32 voor vrijdag.\n@teh leest de update om 12:30.\nSave de map op disk 2.",
+        "literal": "Vraag 8 in the main chat.\nEdit file TX-32 voor orijdag.\n@teh leest de update om 12:30.\nSave de map op disk 2.",
+        "raw": "Vraag 8 in the main chat.\nEdit file TX-32 voor orijdag.\n@teh leest de update om 12:30.\nSave de map op disk 2.",
+        "accepted": "Vraag 8 in the main chat.\nEdit file TX-32 voor orijdag.\n@teh leest de update om 12:30.\nSave de map op disk 2.",
+        "rejected": false
+      },
+      {
+        "target": "Vraag 12 in the main chat.\nEdit file TX-33 voor vrijdag.\n@teh leest de update om 13:30.\nSave de map op disk 3.",
+        "literal": "Vraag 12 in the main chat.\nEdit file TX-33 voor vrijdag.\n@teh leest de update om 13:30.\nSave de map op disk 3.",
+        "raw": "Vraag 12 in the main chat.\nEdit file TX-33 voor vrijdag.\n@the leest de update om 13:30.\nSave de map op disk 3.",
+        "accepted": "Vraag 12 in the main chat.\nEdit file TX-33 voor vrijdag.\n@teh leest de update om 13:30.\nSave de map op disk 3.",
+        "rejected": true
+      },
+      {
+        "target": "Vraag 16 in the main chat.\nEdit file TX-34 voor vrijdag.\n@teh leest de update om 14:30.\nSave de map op disk 4.",
+        "literal": "Vraag 16 in the main chat.\nEdit file TX-34 voor orijdag.\n@teh leest de update om 14:30.\nSave de map op disk 4.",
+        "raw": "Vraag 16 in the main chat.\nEdit file TX-34 voor orijdag.\n@teh leest de update om 14:30.\nSave de map op disk 4.",
+        "accepted": "Vraag 16 in the main chat.\nEdit file TX-34 voor orijdag.\n@teh leest de update om 14:30.\nSave de map op disk 4.",
+        "rejected": false
+      },
+      {
+        "target": "Vraag 20 in the main chat.\nEdit file TX-35 voor vrijdag.\n@teh leest de update om 15:30.\nSave de map op disk 5.",
+        "literal": "Vraag 20 in the main chat.\nEdit file TX-35 voor vrijdag.\n@teh leest de update om 15:30.\nSave de map op disk 5.",
+        "raw": "Vraag 20 in the main chat.\nEdit file TX-35 voor vrijdag.\n@the leest de update om 15:30.\nSave de map op disk 5.",
+        "accepted": "Vraag 20 in the main chat.\nEdit file TX-35 voor vrijdag.\n@teh leest de update om 15:30.\nSave de map op disk 5.",
+        "rejected": true
+      },
+      {
+        "target": "Vraag 24 in the main chat.\nEdit file TX-36 voor vrijdag.\n@teh leest de update om 16:30.\nSave de map op disk 6.",
+        "literal": "Vraag 24 in the main chat.\nEdit file TX-36 voor orijdag.\n@teh leest de update om 16:30.\nSave de map op disk 6.",
+        "raw": "Vraag 24 in the main chat.\nEdit file TX-36 voor orijdag.\n@teh leest de update om 16:30.\nSave de map op disk 6.",
+        "accepted": "Vraag 24 in the main chat.\nEdit file TX-36 voor orijdag.\n@teh leest de update om 16:30.\nSave de map op disk 6.",
+        "rejected": false
+      },
+      {
+        "target": "Vraag 28 in the main chat.\nEdit file TX-37 voor vrijdag.\n@teh leest de update om 17:30.\nSave de map op disk 7.",
+        "literal": "Vraag 28 in the main chat.\nEdit file TX-37 voor vrijdag.\n@teh leest de update om 17:30.\nSave de map op disk 7.",
+        "raw": "Vraag 28 in the main chat.\nEdit file TX-37 voor vrijdag.\n@the leest de update om 17:30.\nSave de map op disk 7.",
+        "accepted": "Vraag 28 in the main chat.\nEdit file TX-37 voor vrijdag.\n@teh leest de update om 17:30.\nSave de map op disk 7.",
+        "rejected": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": "Ultimate-OCR-6",
+  "rank": 8,
+  "vision": true,
+  "accum": 2,
+  "dataset": "3f0b3e79db7404e90903b4b436255d2037bb215994140ef06100b1df37c77978",
+  "parameters": 483328,
+  "history": [
+    {
+      "examples": 0,
+      "validation_loss": 1.0681743174791336,
+      "seconds": 0
+    },
+    {
+      "examples": 32,
+      "validation_loss": 1.0506843030452728,
+      "seconds": 31.5010024170042,
+      "peak_rss": 6359531520
+    }
+  ]
+}

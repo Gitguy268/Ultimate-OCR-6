@@ -1,0 +1,30 @@
+{
+  "model": "Ultimate-OCR-6-Autocorrect",
+  "base_model": "xiaomi-research/Xiaomi-OCR-0",
+  "base_sha256": "d4551e9f6127ac9e35cff7b4f7a72a90410e03e6c8676a36f0e2b7eaeb5d5348",
+  "rank": 16,
+  "parameters": 901120,
+  "history": [
+    {
+      "examples": 0,
+      "validation_loss": 1.3755870295895472,
+      "seconds": 3.061689458001638
+    },
+    {
+      "examples": 32,
+      "validation_loss": 0.34590528866586584,
+      "seconds": 21.69170275000215
+    },
+    {
+      "examples": 64,
+      "validation_loss": 0.34541563433595,
+      "seconds": 44.72171837500355
+    },
+    {
+      "examples": 96,
+      "validation_loss": 0.3027465263795521,
+      "seconds": 62.04152108300332
+    }
+  ],
+  "exported_examples": 96
+}
