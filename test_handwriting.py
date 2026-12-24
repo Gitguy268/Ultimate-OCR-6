@@ -106,6 +106,7 @@ class HandwritingTests(unittest.TestCase):
                  writer='writer',page='a',attribution='citation',text='hi',image='a.png',sha256='hash',
                  origin='collection',language='eng',writing_type='handwritten',transforms=[],split='test')
         self.assertTrue(approved(row))
+        self.assertTrue(approved(dict(row,source='LvW-Handwriting',license='CC-BY-4.0')))
         for key,bad in [('source','IAM'),('license','unverified'),('training_rights_verified',False),
                         ('verified',False),('writing_type','printed'),('language','deu'),('teacher','Hello!')]:
             self.assertFalse(approved(dict(row,**{key:bad})))
