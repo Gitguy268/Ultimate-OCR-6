@@ -59,7 +59,7 @@ def pen_candidates(args):
 def approved(row):
     if row.get('verified') is not True or row.get('training_rights_verified') is not True:
         return False
-    if row.get('source') not in ('GNHK','CATMuS Modern','PenGPT','Dutch collection'):
+    if row.get('source') not in ('GNHK','CATMuS Modern','PenGPT','Dutch collection','LvW-Handwriting'):
         return False
     if row.get('source')=='CATMuS Modern' and row.get('writing_type')!='handwritten':
         return False
